@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "blockbookanvil",
+	"version": "1.0.0",
+	"name": "BlockBookAnvil",
+	"description": "Blocks enchanted books from producing output in anvils.",
+	"authors": [ "Generated" ],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": []
+	},
+	"depends": {
+		"fabric": "*",
+		"minecraft": "1.21.11"
+	},
+	"mixins": [
+		"blockbookanvil.mixins.json"
+	]
+}

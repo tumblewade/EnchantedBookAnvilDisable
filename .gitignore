@@ -1,0 +1,17 @@
+# Ignore Visual Studio files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.ncb
+*.sdf
+*.opensdf
+
+# Ignore build folders
+build/
+out/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
